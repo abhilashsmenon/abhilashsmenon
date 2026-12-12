@@ -8,16 +8,16 @@ I lead data operations and strategy for patient services. When a dashboard numbe
 
 ## Selected projects
 
-**[Smart Travel Concierge](https://github.com/abhilashsmenon/Geminiproject)** · [Watch the demo](https://github.com/abhilashsmenon/Geminiproject/blob/main/demo.gif)  
+**[Smart Travel Concierge](https://github.com/abhilashsmenon/smart-travel-concierge)** · [Watch the demo](https://github.com/abhilashsmenon/smart-travel-concierge/blob/main/demo.gif)  
 A travel agent that remembers preferences across sessions. Built with Google ADK and Vertex AI, it combines maps, weather and currency conversion in one conversation.
 
 **[Where Is My Stuff?](https://github.com/abhilashsmenon/where-is-my-stuff)** · [Try the local demo](https://github.com/abhilashsmenon/where-is-my-stuff#try-the-demo)  
 Move the blue suitcase to another room, then search for the gloves. The app shows the gloves’ new location without making you update each item in the suitcase.
 
-**[Book Comeback Companion](https://github.com/abhilashsmenon/Book-comeback-companion)** · [Reading setup](https://github.com/abhilashsmenon/Book-comeback-companion#reading-flow-update)  
+**[Book Comeback Companion](https://github.com/abhilashsmenon/book-comeback-companion)** · [Reading setup](https://github.com/abhilashsmenon/book-comeback-companion#reading-flow-update)  
 Pick up a book after weeks away. The app remembers the page and chapter and puts paused books first when you resume. An optional iPhone Shortcut starts a 15-minute reading session.
 
-**[Family TV Launcher](https://github.com/abhilashsmenon/TV_Launcher_mini_project)** · [Customize the shortcuts](https://github.com/abhilashsmenon/TV_Launcher_mini_project#change-the-apps)  
+**[Family TV Launcher](https://github.com/abhilashsmenon/family-tv-launcher)** · [Customize the shortcuts](https://github.com/abhilashsmenon/family-tv-launcher#change-the-apps)  
 I adapted an Android TV launcher so my family can reach our three favorite apps with a remote, without scrolling.
 
 ## Six first fills. Two different rates.
