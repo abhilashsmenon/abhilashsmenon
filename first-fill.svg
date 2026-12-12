@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 348" width="1000" height="348" role="img" aria-labelledby="title desc">
+<title id="title">First fills by reporting population</title>
+<desc id="desc">Six out of ten enrolled people filled to date. Among eight people with full follow-up, six filled by day 30.</desc>
+<rect width="1000" height="348" rx="18" fill="#10253a"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f5fbff">
+<g font-size="22" font-weight="bold" letter-spacing="2.6" fill="#8de1cf">
+<text x="38" y="44">FIRST PRESCRIPTION FILL</text>
+<text x="960" y="44" text-anchor="end" fill="#bed0e4">SYNTHETIC DATA</text></g>
+<path d="M38 66H962M38 264H962" stroke="#3c5163" stroke-width="1.5"/>
+<text x="36" y="137" font-size="52" font-weight="bold">60%</text>
+<text x="186" y="115" font-weight="bold" font-size="25">All enrollees</text>
+<text x="186" y="146" font-size="24" fill="#c3d3e2">6 of 10 filled to date</text>
+<circle cx="473" cy="120" r="18" fill="#72e1c1"/>
+<circle cx="525" cy="120" r="18" fill="#72e1c1"/>
+<circle cx="577" cy="120" r="18" fill="#72e1c1"/>
+<circle cx="629" cy="120" r="18" fill="#72e1c1"/>
+<circle cx="681" cy="120" r="18" fill="#72e1c1"/>
+<circle cx="733" cy="120" r="18" fill="#72e1c1"/>
+<circle cx="785" cy="120" r="16.5" stroke-width="3" stroke="#cadbeb" fill="none"/>
+<circle cx="837" cy="120" r="16.5" stroke-width="3" stroke="#cadbeb" fill="none"/>
+<circle cx="889" cy="120" r="17" stroke-width="3.5" stroke="#ffc477" stroke-dasharray="7 4" fill="none"/>
+<circle cx="941" cy="120" r="17" stroke-width="3.5" stroke="#ffc477" stroke-dasharray="7 4" fill="none"/>
+<text x="36" y="227" font-size="52" font-weight="bold">75%</text>
+<text x="186" y="205" font-weight="bold" font-size="25">30 days observed</text>
+<text x="186" y="236" font-size="24" fill="#c3d3e2">6 of 8 filled by day 30</text>
+<circle cx="473" cy="210" r="18" fill="#72e1c1"/>
+<circle cx="525" cy="210" r="18" fill="#72e1c1"/>
+<circle cx="577" cy="210" r="18" fill="#72e1c1"/>
+<circle cx="629" cy="210" r="18" fill="#72e1c1"/>
+<circle cx="681" cy="210" r="18" fill="#72e1c1"/>
+<circle cx="733" cy="210" r="18" fill="#72e1c1"/>
+<circle cx="785" cy="210" r="16.5" stroke-width="3" stroke="#cadbeb" fill="none"/>
+<circle cx="837" cy="210" r="16.5" stroke-width="3" stroke="#cadbeb" fill="none"/>
+<path d="M879 210h20" stroke="#829ab0" stroke-width="3" stroke-linecap="round"/>
+<path d="M931 210h20" stroke="#829ab0" stroke-width="3" stroke-linecap="round"/>
+<g font-size="24" fill="#e2eaf3">
+<circle cx="48" cy="306" r="10" fill="#72e1c1"/><text x="70" y="314">Filled</text>
+<circle cx="220" cy="306" r="9" stroke="#cadbeb" stroke-width="2.5" fill="none"/><text x="242" y="314">No fill by day 30</text>
+<circle cx="491" cy="306" r="10" stroke="#ffc477" stroke-width="2.5" stroke-dasharray="5 3" fill="none"/><text x="513" y="314">Still in window</text>
+<path d="M772 306h18" stroke="#829ab0" stroke-width="3" stroke-linecap="round"/><text x="806" y="314">Excluded</text>
+</g></g></svg>
